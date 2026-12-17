@@ -1,16 +1,22 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import YearCard from '../components/YearCard.astro';
+
+const allJson = import.meta.glob('../data/*.json', { eager: true });
+const years = Object.values(allJson)
+  .map((module: any) => String(module.default.year))
+  .sort((a, b) => Number(b) - Number(a));
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <div class="bg-gala-surface/60 backdrop-blur-xs mx-auto w-full p-5 rounded-3xl border border-gala-border/80 shadow-2xl max-w-7xl">
+    <h1 class="text-4xl font-extrabold text-center tracking-tight bg-linear-to-b from-gala-text to-gala-muted bg-clip-text text-transparent mb-10">
+      Años
+    </h1>
+    <section class="grid grid-cols-4 gap-5 px-5 mx-auto">
+      {years.map((year) => (
+        <YearCard key={year} year={year} />
+      ))}
+    </section>
+  </div>
+</Layout>
