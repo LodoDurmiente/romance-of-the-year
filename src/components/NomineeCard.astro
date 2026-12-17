@@ -1,0 +1,65 @@
+---
+const { nominee, hasWinner = false } = Astro.props;
+
+function getYoutubeEmbedUrl(url?: string) {
+  if (!url) return null;
+  const match = url.match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/,
+  );
+  return match ? `https://www.youtube-nocookie.com/embed/${match[1]}` : null;
+}
+
+const embedUrl = getYoutubeEmbedUrl(nominee.mediaUrl);
+
+const isWinner = Boolean(nominee.isWinner);
+---
+
+<article
+  class:list={[
+    'group/card bg-gala-surface border border-gala-border rounded-xl p-3 h-full flex flex-col gap-2 shadow-md hover:shadow-xl hover:border-gala-rose/60 hover:-translate-y-1 transition-all duration-300',
+    isWinner
+      ? 'bg-linear-to-b from-gala-gold/15 via-gala-surface to-gala-surface border-2 border-gala-gold shadow-[0_0_28px_-4px_rgba(229,184,75,0.4)] -translate-y-1 hover:-translate-y-1.5'
+      : 'bg-gala-surface border border-gala-border hover:border-gala-rose/60 shadow-md hover:shadow-xl hover:-translate-y-1',
+    !isWinner && hasWinner && 'opacity-75 hover:opacity-100',
+  ]}
+>
+  {isWinner && (
+    <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-gala-gold text-gala-bg shadow-sm mb-1">
+      ★ Ganador
+    </span>
+  )}
+  <img
+    src={nominee.image}
+    alt={nominee.title}
+    class:list={[
+      'w-full aspect-2/3 object-cover rounded-lg mb-2 shadow-sm group-hover/card:brightness-105 transition-all',
+      isWinner ? 'ring-1 ring-gala-gold/50' : 'group-hover/card:brightness-105',
+    ]}
+  />
+  <h3
+    class:list={[
+      'font-bold text-base text-gala-text leading-snug group-hover/card:text-gala-gold-light transition-colors',
+      isWinner
+        ? 'text-gala-gold-light'
+        : 'text-gala-text group-hover/card:text-gala-gold-light',
+    ]}
+  >
+    {nominee.title}
+  </h3>
+  {nominee.subtitle && (
+    <p class="text-xs text-gala-muted leading-relaxed">{nominee.subtitle}</p>
+  )}
+
+  {embedUrl && (
+    <div class="mt-auto pt-3 border-t border-gala-border/60">
+      <iframe
+        src={embedUrl}
+        title={nominee.title}
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        class="w-full aspect-video rounded-lg mt-3 border border-gala-border"
+      ></iframe>
+    </div>
+  )}
+</article>

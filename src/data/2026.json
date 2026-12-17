@@ -1,0 +1,375 @@
+{
+  "year": 2026,
+  "title": "Romance Anime & Manga Awards 2026",
+  "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+  "categories": [
+    {
+      "id": "anime-del-ano",
+      "name": "Anime del Año",
+      "nominees": [
+        {
+          "title": "Koori no Jouheki",
+          "subtitle": "Studio KAI",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "subtitle": "CONNECT",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169580-nXxpmqu6UVux.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+          "subtitle": "Makaria",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202269-7KNj8s2fSsJJ.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Seihantai na Kimi to Boku",
+          "subtitle": "Lapin Track",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210031-TppgcHZh46LY.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "manga-del-ano",
+      "name": "Manga del Año",
+      "nominees": [
+        {
+          "title": "Oshi Atteru Futari",
+          "subtitle": "Miri",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx213062-rpqCJlaJCxzp.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Kakushite Kisetsu wa Ao wo Shiru",
+          "subtitle": "Shio Satou",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215192-WwKBwjDB0Fjr.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake",
+          "subtitle": "Akitaka",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217046-0tlIpgpUZbrr.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Kimi no Kami ga Kininarunda",
+          "subtitle": "Ryou Kaneda",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217980-Bmh1yBRBh45O.png",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mejor-pareja",
+      "name": "Mejor Pareja / Química",
+      "nominees": [
+        {
+          "title": "Mahiru & Amane",
+          "subtitle": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143338-zhyDVYgEzsm5.png",
+          "isWinner": false
+        },
+        {
+          "title": "Nishi & Yamada",
+          "subtitle": "Seihantai na Kimi to Boku",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210031-TppgcHZh46LY.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Sasaki & Yamada",
+          "subtitle": "Super no Ura de Yani Suu Futari",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx147149-9DQ4upJAV2kQ.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Maki & Umi",
+          "subtitle": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169580-nXxpmqu6UVux.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "personaje-mejor-desarrollado",
+      "name": "Personaje Mejor Desarrollado",
+      "nominees": [
+        {
+          "title": "Minato Amamiya",
+          "subtitle": "Koori no Jouheki",
+          "image": "https://cdn.myanimelist.net/images/characters/8/606963.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Koharu Fuyutsuki",
+          "subtitle": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+          "image": "https://cdn.myanimelist.net/images/characters/15/629932.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Yoi Takiguchi",
+          "subtitle": "Uruwashi no Yoi no Tsuki",
+          "image": "https://cdn.myanimelist.net/images/characters/11/592425.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Tougo Sakuradaimon",
+          "subtitle": "Ponkotsu Fuuki Iin to Skirt take ga Futekisetsu na JK no Hanashi",
+          "image": "https://cdn.myanimelist.net/images/characters/9/628747.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mejor-continuacion",
+      "name": "Mejor Continuación",
+      "nominees": [
+        {
+          "title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+          "subtitle": "Segunda temporada",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170019-djbN0b934MhE.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Boku no Kokoro no Yabai Yatsu",
+          "subtitle": "Película",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182317-zzpOnAECrM2o.png",
+          "isWinner": false
+        },
+        {
+          "title": "Hanazakari no Kimitachi e",
+          "subtitle": "Segunda temporada",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209669-7GlPe2ra5f1i.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Ao no Hako",
+          "subtitle": "Segunda temporada",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "isWinner": true
+        }
+      ]
+    },
+    {
+      "id": "mas-innovador",
+      "name": "Más Innovador / Original",
+      "nominees": [
+        {
+          "title": "Marriagetoxin",
+          "subtitle": "Sicarios, matrimonios concertados y acción desenfrenada",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199547-LAaG3cmKCGhr.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Mayonaka Heart Tune",
+          "subtitle": "Un misterio romántico resuelto a través de la voz y la radio nocturna",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187942-c2cZvunJGfiE.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Kimi ga Shinu made Koi wo Shitai",
+          "subtitle": "Fantasía oscura donde el amor florece en una academia de armas vivientes",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187260-WW5RBa5NINRP.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Aishiteru Game wo Owarasetai",
+          "subtitle": "Una batalla psicológica infantil convertida en duelo sentimental",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194393-0H9yYABu6y0i.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mejor-animacion",
+      "name": "Mejor Animación / Estilo Visual",
+      "nominees": [
+        {
+          "title": "Ao no Hako Season 2",
+          "subtitle": "Telecom Animation Film",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Kimi ga Shinu made Koi wo Shitai",
+          "subtitle": "ROLL2",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187260-WW5RBa5NINRP.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Koori no Jouheki",
+          "subtitle": "Studio KAI",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Ponkotsu Fuuki Iin to Skirt take ga Futekisetsu na JK no Hanashi",
+          "subtitle": "Zero-G",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189987-CkTDPfD7vu2Y.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mejor-dibujo",
+      "name": "Mejor Dibujo (Manga)",
+      "nominees": [
+        {
+          "title": "Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake",
+          "subtitle": "Akitaka",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217046-0tlIpgpUZbrr.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Yotte, Hatsukoi wa Shoumei Sareta. Delta to Gamma no Rigakubu Note",
+          "subtitle": "Lap Tsutsumi",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx212666-iT91p6MgAMEO.png",
+          "isWinner": false
+        },
+        {
+          "title": "Kakushite Kisetsu wa Ao wo Shiru",
+          "subtitle": "Shio Satou",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215192-WwKBwjDB0Fjr.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Ao to Haru",
+          "subtitle": "Aki Kusaka",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx212434-uRUHh4Zmx9Ft.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mejor-opening",
+      "name": "Mejor Opening",
+      "nominees": [
+        {
+          "title": "Megane wo Hazushite - noa",
+          "subtitle": "Seihantai na Kimi to Boku",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184951-s8Lg2muPBhdX.jpg",
+          "mediaUrl": "https://youtu.be/XOKQluw_YLU",
+          "isWinner": false
+        },
+        {
+          "title": "Adrena - YOASOBI",
+          "subtitle": "Hanazakari no Kimitachi e",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177580-ujQw6Ws3oVCi.jpg",
+          "mediaUrl": "https://youtu.be/ARqP5ohiubY",
+          "isWinner": false
+        },
+        {
+          "title": "Kimi no Sei de Aishiteru - CHiCO with HoneyWorks",
+          "subtitle": "Aishiteru Game wo Owarasetai",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194393-0H9yYABu6y0i.jpg",
+          "mediaUrl": "https://youtu.be/WOqPb2ZhhBI",
+          "isWinner": false
+        },
+        {
+          "title": "HIDE AND SEEK - i-dle",
+          "subtitle": "Otaku ni Yasashii Gal wa Inai!?",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199588-M2vtWicvqNbU.jpg",
+          "mediaUrl": "https://youtu.be/5TG_4h29VIg",
+          "isWinner": true
+        }
+      ]
+    },
+    {
+      "id": "mejor-ending",
+      "name": "Mejor Ending",
+      "nominees": [
+        {
+          "title": "Sakasama - Polkadot Stingray",
+          "subtitle": "Koori no Jouheki",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+          "mediaUrl": "https://youtu.be/5Z2vGB9s0mI",
+          "isWinner": true
+        },
+        {
+          "title": "Zutto 1-ban ni Shite ne - Koresawa",
+          "subtitle": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169580-nXxpmqu6UVux.jpg",
+          "mediaUrl": "https://youtu.be/3R_8HNqIB28",
+          "isWinner": false
+        },
+        {
+          "title": "Unmei no Kimi - Mega Shinnosuke",
+          "subtitle": "Seihantai na Kimi to Boku 2nd Season",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210031-TppgcHZh46LY.jpg",
+          "mediaUrl": "https://youtu.be/LjuJgrdh5eY",
+          "isWinner": false
+        },
+        {
+          "title": "Night Dancer - Imase",
+          "subtitle": "Super no Ura de Yani Suu Futari",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196187-0dgFi2CPp3xn.jpg",
+          "mediaUrl": "https://youtu.be/kagoEGKHZvU",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "mayor-descubrimiento",
+      "name": "Mayor Descubrimiento",
+      "nominees": [
+        {
+          "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
+          "subtitle": "Maruno Ise",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx191203-WKfUJ9rlqz7A.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Megane, Tokidoki, Yankee-kun",
+          "subtitle": "Naruki",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128448-7EMeQjdXbB2k.png",
+          "isWinner": false
+        },
+        {
+          "title": "Haimiya-senpai wa Kowakute Kawaii",
+          "subtitle": "Sumu Kamiyama",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201773-ecGmhCRhfu05.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Futari Bus",
+          "subtitle": "Sakane Toyobayashi",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201855-7dEgpKSZhWsH.jpg",
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "id": "anime-mas-esperado",
+      "name": "Anime Más Esperado (2027)",
+      "nominees": [
+        {
+          "title": "Boku no Kokoro no Yabai Yatsu 3rd Season",
+          "subtitle": "Shin-Ei Animation",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209247-PAwWUmhyvBuJ.jpg",
+          "isWinner": false
+        },
+        {
+          "title": "Mayonaka Heart Tune 2nd Season",
+          "subtitle": "Gekkou",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209762-6tyVLvXakCJF.png",
+          "isWinner": false
+        },
+        {
+          "title": "Megane, Tokidoki, Yankee-kun",
+          "subtitle": "WAO World & Studio Flad",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211304-PItzmt5h2yMC.jpg",
+          "isWinner": true
+        },
+        {
+          "title": "Koiseyo Mayakashi Tenshi-domo",
+          "subtitle": "MAPPA",
+          "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213131-8Kksqofy66fL.jpg",
+          "isWinner": false
+        }
+      ]
+    }
+  ]
+}
