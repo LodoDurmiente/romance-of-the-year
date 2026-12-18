@@ -23,13 +23,38 @@ const { data } = Astro.props;
     Nominados de {data.year}
   </h1>
   <div class="container mx-auto max-w-7xl bg-gala-surface/60 backdrop-blur-xs p-3 sm:p-5 rounded-3xl border border-gala-border/80 shadow-2xl">
-    <h2 class="text-xl sm:text-3xl font-bold text-center text-gala-muted tracking-wide uppercase mb-6 sm:mb-8">
-      Categorías
-    </h2>
-    <section class="space-y-4">
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-3 sm:mb-8">
+      <h2 class="text-xl sm:text-3xl font-bold text-gala-muted tracking-wide uppercase">
+        Categorías
+      </h2>
+      <label class="inline-flex min-h-11 cursor-pointer items-center gap-3 text-sm font-semibold text-gala-text">
+        <span>Mostrar ganadores</span>
+        <input
+          id="show-winners"
+          class="winner-toggle"
+          type="checkbox"
+          role="switch"
+          autocomplete="off"
+          aria-controls="category-list"
+        />
+      </label>
+    </div>
+    <section id="category-list" data-show-winners="false" class="space-y-4">
       {data.categories.map((category: any) => (
         <CategoryAccordion category={category} />
       ))}
     </section>
   </div>
 </Layout>
+
+<script>
+  const showWinnersToggle =
+    document.querySelector<HTMLInputElement>('#show-winners');
+  const categoryList = document.querySelector<HTMLElement>('#category-list');
+
+  if (showWinnersToggle && categoryList) {
+    showWinnersToggle.addEventListener('change', () => {
+      categoryList.dataset.showWinners = String(showWinnersToggle.checked);
+    });
+  }
+</script>

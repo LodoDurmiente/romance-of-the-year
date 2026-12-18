@@ -49,6 +49,82 @@ details[open]::details-content {
   opacity: 1;
 }
 
+[data-show-winners='false'] [data-winner-badge] {
+  display: none;
+}
+
+[data-show-winners='true'] [data-winner-card] {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in oklab, var(--color-gala-gold) 15%, transparent),
+    var(--color-gala-surface),
+    var(--color-gala-surface)
+  );
+  border: 2px solid var(--color-gala-gold);
+  box-shadow: 0 0 28px -4px rgb(229 184 75 / 40%);
+  translate: 0 -0.25rem;
+}
+
+[data-show-winners='true'] [data-winner-card]:hover {
+  border-color: var(--color-gala-gold);
+  translate: 0 -0.375rem;
+}
+
+[data-show-winners='true'] [data-winner-image] {
+  outline: 1px solid
+    color-mix(in oklab, var(--color-gala-gold) 50%, transparent);
+  outline-offset: -1px;
+}
+
+[data-show-winners='true'] [data-winner-title] {
+  color: var(--color-gala-gold-light);
+}
+
+[data-show-winners='true'] [data-non-winner-card] {
+  opacity: 0.75;
+}
+
+[data-show-winners='true'] [data-non-winner-card]:hover {
+  opacity: 1;
+}
+
+.winner-toggle {
+  position: relative;
+  flex: none;
+  width: 2.75rem;
+  height: 1.5rem;
+  appearance: none;
+  border-radius: 9999px;
+  background-color: var(--color-gala-border);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.winner-toggle::before {
+  position: absolute;
+  top: 0.25rem;
+  left: 0.25rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background-color: var(--color-gala-text);
+  content: '';
+  transition: transform 0.2s ease;
+}
+
+.winner-toggle:checked {
+  background-color: var(--color-gala-gold);
+}
+
+.winner-toggle:checked::before {
+  transform: translateX(1.25rem);
+}
+
+.winner-toggle:focus-visible {
+  outline: 2px solid var(--color-gala-gold);
+  outline-offset: 2px;
+}
+
 @keyframes fadeSlide {
   from {
     opacity: 0;
