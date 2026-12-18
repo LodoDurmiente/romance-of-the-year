@@ -18,7 +18,7 @@ export async function getStaticPaths() {
 const { data } = Astro.props;
 ---
 
-<Layout>
+<Layout title={`${data.year} | Romance of the Year`}>
   <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-center tracking-tight bg-linear-to-b from-gala-text via-gala-gold-light to-gala-gold bg-clip-text text-transparent mb-6 sm:mb-10">
     Nominados de {data.year}
   </h1>
