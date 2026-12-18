@@ -1,6 +1,8 @@
 ---
 import HeaderCustom from '../components/HeaderCustom.astro';
 import '../styles/global.css';
+
+const { title = 'Romance of the Year' } = Astro.props;
 ---
 
 <html lang="es">
@@ -10,7 +12,7 @@ import '../styles/global.css';
     <link rel="icon" type="image/svg+xml" href="/roty-favicon.svg" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <title>Romance of the Year</title>
+    <title>{title}</title>
   </head>
   <body class="min-h-screen flex flex-col selection:bg-gala-rose/30 selection:text-gala-gold-light">
     <HeaderCustom />
