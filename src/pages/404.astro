@@ -1,0 +1,81 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="404 | Romance of the Year">
+  <section
+    aria-labelledby="not-found-title"
+    class="mx-auto flex min-h-[65vh] max-w-4xl items-center justify-center py-8"
+  >
+    <div class="relative w-full overflow-hidden rounded-3xl border border-gala-border/80 bg-gala-surface/70 px-5 py-10 text-center shadow-2xl sm:px-10 sm:py-14">
+      <div
+        aria-hidden="true"
+        class="absolute -left-12 -top-12 size-40 rounded-full bg-gala-rose/10 blur-3xl"
+      ></div>
+      <div
+        aria-hidden="true"
+        class="absolute -bottom-16 -right-10 size-48 rounded-full bg-gala-gold/10 blur-3xl"
+      ></div>
+
+      <div
+        aria-hidden="true"
+        class="relative mx-auto mb-5 flex size-16 items-center justify-center rounded-full border border-gala-rose/40 bg-gala-rose/10 text-gala-rose sm:size-20"
+      >
+        <svg viewBox="0 0 64 64" fill="none" class="size-9 sm:size-11">
+          <path
+            d="M32 54S6 39 6 21C6 8 22 3 32 17 42 3 58 8 58 21c0 18-26 33-26 33Z"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="m32 17-4 11 7 6-5 12"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+      </div>
+
+      <p class="relative mb-2 text-xs font-bold uppercase tracking-[0.18em] text-gala-gold sm:text-sm">
+        404 / Amor no encontrado
+      </p>
+      <p class="relative mb-3 text-7xl font-black tracking-tight bg-linear-to-r from-gala-rose via-gala-gold-light to-gala-gold bg-clip-text text-transparent sm:text-8xl">
+        404
+      </p>
+      <h1
+        id="not-found-title"
+        class="relative mx-auto mb-4 max-w-2xl text-2xl font-extrabold leading-tight text-gala-text sm:text-4xl"
+      >
+        Te han dado calabazas
+      </h1>
+      <p class="relative mx-auto mb-8 max-w-xl text-sm leading-relaxed text-gala-muted sm:text-base">
+        Ni un triste beso en el festival de verano, ni un episodio de playa:{' '}
+        <br />
+        esta página tiene exactamente las mismas probabilidades de existir que
+        la segunda temporada de tu romance favorito.
+      </p>
+
+      <a
+        href="/"
+        class="relative inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-linear-to-r from-gala-rose to-gala-gold px-6 py-3 font-bold text-gala-bg shadow-lg transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gala-gold"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5">
+          <path
+            d="M19 12H5m0 0 7 7m-7-7 7-7"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+        Pasar página
+      </a>
+      <p class="relative mt-5 text-xs text-gala-muted sm:text-sm">
+        En el fondo, siempre nos quedará el manga.
+      </p>
+    </div>
+  </section>
+</Layout>
