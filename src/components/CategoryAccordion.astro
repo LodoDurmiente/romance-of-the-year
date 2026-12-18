@@ -10,14 +10,14 @@ const hasWinner = category.nominees?.some((nominee: any) => nominee.isWinner);
   id={category.id}
   class="group bg-gala-surface/90 border border-gala-border rounded-2xl overflow-hidden open:border-gala-gold/60 open:shadow-[0_8px_30px_-10px_rgba(0,0,0,0.6)] transition-all duration-300"
 >
-  <summary class="cursor-pointer list-none px-6 py-5 flex items-center justify-between text-2xl font-bold text-gala-text hover:text-gala-gold hover:bg-gala-elevated/50 transition-colors">
+  <summary class="cursor-pointer list-none px-4 py-4 sm:px-6 sm:py-5 flex items-center justify-between gap-3 text-xl sm:text-2xl font-bold text-gala-text hover:text-gala-gold hover:bg-gala-elevated/50 transition-colors">
     <span>{category.name}</span>
-    <span class="text-gala-gold text-sm transition-transform duration-300 group-open:-rotate-90">
+    <span class="shrink-0 text-gala-gold text-sm transition-transform duration-300 group-open:-rotate-90">
       ▼
     </span>
   </summary>
 
-  <div class="px-6 pb-6 pt-5 grid grid-cols-4 gap-5 border-t border-gala-border/60 bg-gala-bg/40 group-open:animate-[fadeSlide_0.35s_ease-out]">
+  <div class="px-3 py-4 sm:px-6 sm:pb-6 sm:pt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 border-t border-gala-border/60 bg-gala-bg/40 group-open:animate-[fadeSlide_0.35s_ease-out]">
     {category.nominees?.map((nominee: any) => {
       return <NomineeCard nominee={nominee} hasWinner={hasWinner} />;
     })}

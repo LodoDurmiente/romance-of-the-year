@@ -9,13 +9,20 @@ const years = Object.values(allJson)
 ---
 
 <Layout>
-  <div class="bg-gala-surface/60 backdrop-blur-xs mx-auto w-full p-5 rounded-3xl border border-gala-border/80 shadow-2xl max-w-7xl">
-    <h1 class="text-4xl font-extrabold text-center tracking-tight bg-linear-to-b from-gala-text to-gala-muted bg-clip-text text-transparent mb-10">
+  <div class="bg-gala-surface/60 backdrop-blur-xs mx-auto w-full p-3 sm:p-5 rounded-3xl border border-gala-border/80 shadow-2xl max-w-7xl">
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-center tracking-tight bg-linear-to-b from-gala-text to-gala-muted bg-clip-text text-transparent mb-6 sm:mb-10">
       Años
     </h1>
-    <section class="grid grid-cols-4 gap-5 px-5 mx-auto">
+    <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 px-1 sm:px-5 mx-auto">
       {years.map((year) => (
-        <YearCard key={year} year={year} />
+        <div
+          class:list={[
+            years.length === 1 &&
+              'col-span-2 sm:col-span-1 w-full max-w-60 mx-auto',
+          ]}
+        >
+          <YearCard year={year} />
+        </div>
       ))}
     </section>
   </div>

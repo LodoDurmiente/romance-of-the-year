@@ -16,7 +16,7 @@ const isWinner = Boolean(nominee.isWinner);
 
 <article
   class:list={[
-    'group/card bg-gala-surface border border-gala-border rounded-xl p-3 h-full flex flex-col gap-2 shadow-md hover:shadow-xl hover:border-gala-rose/60 hover:-translate-y-1 transition-all duration-300',
+    'group/card bg-gala-surface border border-gala-border rounded-xl p-2 sm:p-3 h-full flex flex-col gap-2 shadow-md hover:shadow-xl hover:border-gala-rose/60 hover:-translate-y-1 transition-all duration-300',
     isWinner
       ? 'bg-linear-to-b from-gala-gold/15 via-gala-surface to-gala-surface border-2 border-gala-gold shadow-[0_0_28px_-4px_rgba(229,184,75,0.4)] -translate-y-1 hover:-translate-y-1.5'
       : 'bg-gala-surface border border-gala-border hover:border-gala-rose/60 shadow-md hover:shadow-xl hover:-translate-y-1',
@@ -38,7 +38,7 @@ const isWinner = Boolean(nominee.isWinner);
   />
   <h3
     class:list={[
-      'font-bold text-base text-gala-text leading-snug group-hover/card:text-gala-gold-light transition-colors',
+      'font-bold text-sm sm:text-base text-gala-text leading-snug group-hover/card:text-gala-gold-light transition-colors',
       isWinner
         ? 'text-gala-gold-light'
         : 'text-gala-text group-hover/card:text-gala-gold-light',
@@ -47,7 +47,9 @@ const isWinner = Boolean(nominee.isWinner);
     {nominee.title}
   </h3>
   {nominee.subtitle && (
-    <p class="text-xs text-gala-muted leading-relaxed">{nominee.subtitle}</p>
+    <p class="text-[11px] sm:text-xs text-gala-muted leading-relaxed">
+      {nominee.subtitle}
+    </p>
   )}
 
   {embedUrl && (

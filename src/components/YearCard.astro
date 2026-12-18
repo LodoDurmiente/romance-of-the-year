@@ -8,7 +8,7 @@ const coverImage = yearData?.coverImage;
 
 <a
   href={`/${year}`}
-  class="group w-full rounded-2xl aspect-2/3 max-h-150 p-5 text-center relative flex items-end justify-center overflow-hidden border border-gala-border bg-gala-surface shadow-lg duration-300 transition-all hover:shadow-[0_12px_32px_-8px_rgba(229,184,75,0.25)] hover:border-gala-gold/80 hover:-translate-y-1.5"
+  class="group w-full rounded-2xl aspect-2/3 max-h-150 p-3 sm:p-5 text-center relative flex items-end justify-center overflow-hidden border border-gala-border bg-gala-surface shadow-lg duration-300 transition-all hover:shadow-[0_12px_32px_-8px_rgba(229,184,75,0.25)] hover:border-gala-gold/80 hover:-translate-y-1.5"
 >
   {coverImage && (
     <div>
@@ -22,7 +22,7 @@ const coverImage = yearData?.coverImage;
     </div>
   )}
 
-  <h2 class="relative text-3xl font-black tracking-wider text-gala-text drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] group-hover:text-gala-gold transition-colors z-10">
+  <h2 class="relative text-2xl sm:text-3xl font-black tracking-wider text-gala-text drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] group-hover:text-gala-gold transition-colors z-10">
     {year}
   </h2>
 </a>
