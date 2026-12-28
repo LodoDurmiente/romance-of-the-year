@@ -52,7 +52,38 @@ for (const edition of editions) {
 const categories = Array.from(categoriesMap.values());
 ---
 
-<Layout title="Sobre la web | Romance of the Year">
+<Layout
+  title="Sobre la web | Romance of the Year"
+  description="Cómo se eligen los nominados y ganadores de Romance of the Year y explicación detallada de cada categoría de la gala."
+  structuredData={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'Sobre Romance of the Year',
+      description: 'Criterios de selección, nominados y ganadores de Romance of the Year.',
+      url: new URL('/about/', Astro.site).toString(),
+      inLanguage: 'es',
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Inicio',
+          item: Astro.site?.toString(),
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Sobre la web',
+          item: new URL('/about/', Astro.site).toString(),
+        },
+      ],
+    },
+  ]}
+>
   <div class="mx-auto max-w-5xl space-y-6 sm:space-y-8">
     <section class="rounded-3xl border border-gala-border/80 bg-gala-surface/60 p-5 shadow-2xl backdrop-blur-xs sm:p-8">
       <p class="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-gala-rose">

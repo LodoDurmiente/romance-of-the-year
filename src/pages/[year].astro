@@ -18,7 +18,38 @@ export async function getStaticPaths() {
 const { data } = Astro.props;
 ---
 
-<Layout title={`${data.year} | Romance of the Year`}>
+<Layout
+  title={`${data.title} | Romance of the Year`}
+  description={`Nominados y ganadores de Romance of the Year ${data.year}. Consulta todas las categorías y descubre los mejores romances del año.`}
+  structuredData={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: `Romance of the Year ${data.year}`,
+      description: `Nominados y ganadores de Romance of the Year ${data.year}.`,
+      url: new URL(`/${data.year}/`, Astro.site).toString(),
+      inLanguage: 'es',
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Inicio',
+          item: Astro.site?.toString(),
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: String(data.year),
+          item: new URL(`/${data.year}/`, Astro.site).toString(),
+        },
+      ],
+    },
+  ]}
+>
   <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-center tracking-tight bg-linear-to-b from-gala-text via-gala-gold-light to-gala-gold bg-clip-text text-transparent mb-6 sm:mb-10">
     Nominados de {data.year}
   </h1>

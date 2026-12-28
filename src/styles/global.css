@@ -1,18 +1,15 @@
 @import 'tailwindcss';
 
 @theme {
-  /* Fondos y superficies */
   --color-gala-bg: #09090b;
   --color-gala-surface: #141418;
   --color-gala-elevated: #1e1e24;
   --color-gala-border: #27272a;
 
-  /* Acentos */
   --color-gala-gold: #e5b84b;
   --color-gala-gold-light: #f7d98c;
   --color-gala-rose: #e15b78;
 
-  /* Tipografía */
   --color-gala-text: #f4f4f5;
   --color-gala-muted: #a1a1aa;
 }
