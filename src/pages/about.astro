@@ -1,0 +1,132 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+interface CategoryData {
+  id: string;
+  name: string;
+  description?: string;
+}
+
+interface YearData {
+  year: number;
+  categories: CategoryData[];
+}
+
+interface UniqueCategory {
+  id: string;
+  name: string;
+  description: string;
+  years: number[];
+}
+
+const allJson = import.meta.glob<{ default: YearData }>('../data/*.json', {
+  eager: true,
+});
+
+const editions = Object.values(allJson)
+  .map((mod) => mod.default)
+  .sort((a, b) => a.year - b.year);
+
+const categoriesMap = new Map<string, UniqueCategory>();
+
+for (const edition of editions) {
+  for (const category of edition.categories) {
+    const cleanName = category.name.replace(/\s*\(\d{4}\)$/, '');
+    const existing = categoriesMap.get(category.id);
+
+    if (existing) {
+      existing.name = cleanName;
+      if (category.description) existing.description = category.description;
+      existing.years.push(edition.year);
+    } else {
+      categoriesMap.set(category.id, {
+        id: category.id,
+        name: cleanName,
+        description: category.description ?? '',
+        years: [edition.year],
+      });
+    }
+  }
+}
+
+const categories = Array.from(categoriesMap.values());
+---
+
+<Layout title="Sobre la web | Romance of the Year">
+  <div class="mx-auto max-w-5xl space-y-6 sm:space-y-8">
+    <section class="rounded-3xl border border-gala-border/80 bg-gala-surface/60 p-5 shadow-2xl backdrop-blur-xs sm:p-8">
+      <p class="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-gala-rose">
+        Sobre el proyecto
+      </p>
+      <h1 class="mb-4 text-3xl font-extrabold tracking-tight text-gala-text sm:text-5xl">
+        Romance of the Year
+      </h1>
+      <p class="max-w-3xl text-base leading-7 text-gala-muted sm:text-lg sm:leading-8">
+        Un espacio para celebrar las historias de amor del anime y el manga.
+        Cada año reúno las obras de romance que he visto o leído y les otorgo
+        los premios que considero que merecen. En cada caso, aplico mi opinión
+        personal y ningún premio o nominado debería ser tomado en serio.
+      </p>
+    </section>
+
+    <section
+      aria-labelledby="nominados-ganadores"
+      class="rounded-3xl border border-gala-border/80 bg-gala-surface/60 p-5 shadow-2xl backdrop-blur-xs sm:p-8"
+    >
+      <h2
+        id="nominados-ganadores"
+        class="mb-3 text-2xl font-bold text-gala-gold-light sm:text-3xl"
+      >
+        Nominados y ganadores
+      </h2>
+      <p class="mb-6 max-w-3xl leading-7 text-gala-muted">
+        Explicación de cómo se eligen los nominados y se determinan los
+        ganadores.
+      </p>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article class="rounded-2xl border border-gala-border bg-gala-bg/50 p-5">
+          <h3 class="mb-2 text-lg font-semibold text-gala-text">Nominados</h3>
+          <p class="text-sm leading-6 text-gala-muted">
+            De todas las obras que he visto y leído, hago un filtro para elegir
+            cuatro que encajen en cada categoría. Por desgracia, hay obras que
+            no llego a nominar.
+          </p>
+        </article>
+        <article class="rounded-2xl border border-gala-border bg-gala-bg/50 p-5">
+          <h3 class="mb-2 text-lg font-semibold text-gala-text">Ganadores</h3>
+          <p class="text-sm leading-6 text-gala-muted">
+            Busco los puntos fuertes y flojos de cada uno de los nominados y voy
+            descartando los que creo que no son merecedores del premio por
+            distintos motivos.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section
+      aria-labelledby="categorias"
+      class="rounded-3xl border border-gala-border/80 bg-gala-surface/60 p-5 shadow-2xl backdrop-blur-xs sm:p-8"
+    >
+      <h2
+        id="categorias"
+        class="mb-2 text-2xl font-bold text-gala-gold-light sm:text-3xl"
+      >
+        Categorías
+      </h2>
+      <p class="mb-6 max-w-3xl leading-7 text-gala-muted">
+        Cada categoría reconoce una forma distinta de destacar dentro del anime
+        y el manga románticos.
+      </p>
+      <dl class="grid gap-3 sm:grid-cols-2">
+        {categories.map((category: any) => (
+          <div class="rounded-2xl border border-gala-border bg-gala-bg/50 p-5">
+            <dt class="mb-2 font-semibold text-gala-text">{category.name}</dt>
+            <dd class="text-sm leading-6 text-gala-muted">
+              {category.description}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  </div>
+</Layout>

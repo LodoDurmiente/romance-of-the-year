@@ -6,6 +6,7 @@
     {
       "id": "anime-del-ano",
       "name": "Anime del Año",
+      "description": "Serie o película animada de romance que es superior al resto en términos de historia, personajes y desarrollo.",
       "nominees": [
         {
           "title": "Koori no Jouheki",
@@ -36,6 +37,7 @@
     {
       "id": "manga-del-ano",
       "name": "Manga del Año",
+      "description": "Manga, manhwa o manhua de romance que, en términos de narrativa, personajes y desarrollo, es imbatible.",
       "nominees": [
         {
           "title": "Oshi Atteru Futari",
@@ -66,6 +68,7 @@
     {
       "id": "mejor-pareja",
       "name": "Mejor Pareja / Química",
+      "description": "Pareja cuya relación es más memorable, ya sea por desarrollo, naturalidad o tensión romántica.",
       "nominees": [
         {
           "title": "Mahiru & Amane",
@@ -96,6 +99,7 @@
     {
       "id": "personaje-mejor-desarrollado",
       "name": "Personaje Mejor Desarrollado",
+      "description": "Personaje cuya evolución y desarrollo destacan sobre los demás.",
       "nominees": [
         {
           "title": "Minato Amamiya",
@@ -126,6 +130,7 @@
     {
       "id": "mejor-continuacion",
       "name": "Mejor Continuación",
+      "description": "Secuela que retoma una obra anterior y la desarrolla de mejor forma.",
       "nominees": [
         {
           "title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
@@ -156,6 +161,7 @@
     {
       "id": "mas-innovador",
       "name": "Más Innovador / Original",
+      "description": "Serie o película animada de romance cuya idea o premisa es más original.",
       "nominees": [
         {
           "title": "Marriagetoxin",
@@ -186,6 +192,7 @@
     {
       "id": "mejor-animacion",
       "name": "Mejor Animación / Estilo Visual",
+      "description": "Serie o película animada que sobresale por su animación, dirección artística o identidad visual.",
       "nominees": [
         {
           "title": "Ao no Hako Season 2",
@@ -216,6 +223,7 @@
     {
       "id": "mejor-dibujo",
       "name": "Mejor Dibujo (Manga)",
+      "description": "Obra cuyo apartado gráfico (trazos, composición de viñetas...) resulta inigualable entre las demás.",
       "nominees": [
         {
           "title": "Yoimiya Nagi ga Manager ni Yashoku wo Tsukuru Wake",
@@ -246,6 +254,7 @@
     {
       "id": "mejor-opening",
       "name": "Mejor Opening",
+      "description": "Secuencia de apertura que, tanto sonora como visualmente, destaca sobre el resto.",
       "nominees": [
         {
           "title": "Megane wo Hazushite - noa",
@@ -280,6 +289,7 @@
     {
       "id": "mejor-ending",
       "name": "Mejor Ending",
+      "description": "Secuencia de cierre que impacta más en el espectador.",
       "nominees": [
         {
           "title": "Sakasama - Polkadot Stingray",
@@ -314,6 +324,7 @@
     {
       "id": "mayor-descubrimiento",
       "name": "Mayor Descubrimiento",
+      "description": "Obra que, sin ser de este año, más ha gustado en el transcurso del mismo.",
       "nominees": [
         {
           "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
@@ -344,6 +355,7 @@
     {
       "id": "anime-mas-esperado",
       "name": "Anime Más Esperado (2027)",
+      "description": "Serie o película animada a estrenar en el año venidero que más ilusión y expectativas genera.",
       "nominees": [
         {
           "title": "Boku no Kokoro no Yabai Yatsu 3rd Season",

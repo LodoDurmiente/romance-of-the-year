@@ -1,12 +1,22 @@
 <header class="sticky top-0 z-100 p-3 sm:p-6 bg-gala-bg/80 border-b backdrop-blur-md border-gala-border/80 text-center">
-  <nav>
+  <nav class="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:grid sm:grid-cols-[1fr_auto_1fr]">
+    <div class="hidden sm:block" aria-hidden="true"></div>
+
     <a
       href="/"
-      class="inline-block group transition-transform duration-300 hover:scale-105"
+      class="inline-block group transition-transform duration-300 hover:scale-105 sm:justify-self-center"
     >
       <span class="text-xl sm:text-3xl font-extrabold tracking-wider sm:tracking-widest uppercase bg-linear-to-r from-gala-rose via-gala-gold-light to-gala-gold bg-clip-text text-transparent">
         Romance of the Year
       </span>
     </a>
+    <div class="flex justify-end">
+      <a
+        href="/about"
+        class="rounded-2xl whitespace-nowrap shrink-0 px-3 py-1.5 sm:px-4 text-xs sm:text-sm border border-gala-border bg-gala-surface/60 text-gala-muted hover:border-gala-gold/50 hover:text-gala-text transition-colors"
+      >
+        Sobre la web
+      </a>
+    </div>
   </nav>
 </header>
